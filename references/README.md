@@ -20,6 +20,19 @@ Observed default-branch HEADs below were recorded on **21 December 2026** as boo
 | `40-Acres/docs` | https://github.com/40-Acres/docs | Public | MIT | `ee66fe881a6c1a93bbbd0da50eae355bea8137cf` | Public product documentation |
 | `40-Acres/ace` | https://github.com/40-Acres/ace | Public | BUSL-1.1 | `11b7c60e32bf69ad9cf65466640a806a008e794a` | Study only; never vendor |
 
+## Aero Base mainnet anchors (studied 21 December 2026)
+
+Public addresses from [Aero Security docs](https://app.aero.xyz/docs/security). Re-verify before production use. Clean-room ABI only — do not vendor Dromos source.
+
+| Contract | Address | Notes |
+| --- | --- | --- |
+| AERO token | `0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee` | Post-merger token |
+| VotingEscrow (sAERO) | `0xBF7977E1521e9a3032bf7243Ee4712f311f13915` | ERC-721 stakes |
+| Voter (root) | `0x49d7d4f17Ec56Ef8fA04E464AF5D1A4942CC31e6` | `allocate` selector `0xf02e634e` |
+| LeafVoter | `0x382409fad8503FbCdbB27A4211551fa03e884078` | Shared leaf address |
+
+`SaeroVeNftManager` lives in `packages/contracts` (submodule `newtmex/aurove-on-base-contracts`). See [`docs/adr/0003-saero-vote-vault.md`](../docs/adr/0003-saero-vote-vault.md).
+
 ## Additional iaeroProtocol repositories
 
 Record SHAs here when these are studied:
