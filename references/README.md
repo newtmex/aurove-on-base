@@ -31,7 +31,7 @@ Public addresses from [Aero Security docs](https://app.aero.xyz/docs/security). 
 | Voter (root) | `0x49d7d4f17Ec56Ef8fA04E464AF5D1A4942CC31e6` | `allocate` selector `0xf02e634e` |
 | LeafVoter | `0x382409fad8503FbCdbB27A4211551fa03e884078` | Shared leaf address |
 
-`SaeroVoteVault` lives in `packages/contracts` (submodule `newtmex/aurove-on-base-contracts`). See [`docs/adr/0003-saero-vote-vault.md`](../docs/adr/0003-saero-vote-vault.md).
+`SaeroVeNftManager` lives in `packages/contracts` (submodule `newtmex/aurove-on-base-contracts`). See [`docs/adr/0003-saero-vote-vault.md`](../docs/adr/0003-saero-vote-vault.md).
 
 ## Additional iaeroProtocol repositories
 
