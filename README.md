@@ -4,7 +4,7 @@ This repository is the docs-first home for extending **Aurove** from Mezo to **A
 
 Aurove currently makes Mezo voting-escrow (veNFT) positions liquid through ERC-1155 tranches, ERC-20 ID20 wrappers, and a Horizon bridge into Base liquidity. The work in this monorepo studies Aero / MetaDEX, liquid-staking designs, and self-repaying loan systems so that Aurove can operate natively or hybrid-natively on Base after the 22 October 2026 Aerodrome → Aero transition.
 
-Until architecture ADRs are approved, this tree holds research, architecture notes, security templates, and operating rules. Implementation packages are placeholders only.
+Until architecture ADRs are approved, this tree holds research, architecture notes, security templates, and operating rules. `packages/sdk` and `packages/app` remain placeholders; `packages/contracts` is a Foundry submodule scaffold (`newtmex/aurove-on-base-contracts`) ready for Base implementation after ADRs land.
 
 ## Mission
 
@@ -25,7 +25,7 @@ Extend Aurove from Mezo to Aero on Base and beyond, without copying restricted-l
 | Decisions | [`docs/adr/`](docs/adr/0000-template.md) | Architecture decision records |
 | Bots | [`docs/bots/`](docs/bots/handbook.md) | Handbook and roster for the six specialist bots |
 | Upstream pins | [`references/README.md`](references/README.md) | Upstream URLs and commit SHAs (no clones) |
-| Future packages | [`packages/`](packages/contracts/README.md) | Contracts, SDK, and app placeholders |
+| Packages | [`packages/`](packages/contracts/README.md) | Contracts Foundry submodule; SDK and app placeholders |
 
 ## Specialist bots
 
@@ -42,7 +42,7 @@ Six commissioned bots share this repository. Full ownership is in [`docs/bots/ro
 
 ## Key repository rules
 
-1. **Docs first.** Architecture, research, and ADRs land before implementation. `packages/{contracts,sdk,app}` stay placeholders until those ADRs are approved.
+1. **Docs first.** Architecture, research, and ADRs land before product implementation. `packages/contracts` is a Foundry submodule (Counter scaffold only); `packages/sdk` and `packages/app` stay placeholders until ADRs are approved.
 2. **No vendored Dromos or BUSL code.** `dromos-labs/metadex-public` and `dromos-labs/metadex-slipstream-public` use the Dromos Restricted Use License 1.0, which forbids production use. `40-Acres/ace` uses BUSL-1.1. Never copy, paste, clone into this tree, or vendor code from those repositories. All guides here are clean-room documentation and study notes.
 3. **Pull-request workflow.** Changes go through a pull request against `main`. Do not merge automatically unless Levi Chimezie explicitly asks.
 4. **British English** in documentation and bot output.
