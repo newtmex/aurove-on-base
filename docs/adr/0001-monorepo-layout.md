@@ -36,7 +36,7 @@ packages/
 Rules:
 
 1. Documentation, study notes, and ADRs land before implementation.
-2. `packages/sdk` and `packages/app` remain placeholders until architecture ADRs are approved. `packages/contracts` is a git submodule (`newtmex/aurove-on-base-contracts`) with a Foundry scaffold (compiler pins match grow/id20); product contracts wait on ADRs.
+2. `packages/sdk` and `packages/app` remain placeholders until architecture ADRs are approved. `packages/contracts` is a git submodule (`newtmex/aurove-on-base-contracts`) with Foundry pins matching grow/id20; `VeNftManager` + `Vault` are the first product contracts (see [`0003-saero-vote-vault.md`](0003-saero-vote-vault.md)).
 3. Implementation packages follow Aurove’s pnpm + Foundry (+ Hardhat when needed) conventions rather than inventing a new toolchain.
 4. Upstream repositories are referenced, never cloned into this tree.
 5. Changes land through pull requests against `main`. Automatic merges are forbidden unless Levi explicitly asks.
